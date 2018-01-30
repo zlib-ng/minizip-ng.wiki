@@ -10,6 +10,6 @@ Welcome to the minizip wiki!
 
 * [PKWARE APP NOTE](https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT)
 
-**OSX Instructions**
+**OSX Prerequisites**
 
 `brew install pkgconfig`
