@@ -16,6 +16,6 @@ Prerequisite pkgconfig is required for cmake
 
 * `brew install pkgconfig`
 
-To build XCode projects
+To create XCode projects
 
 * `cmake -G Xcode`
