@@ -10,6 +10,12 @@ Welcome to the minizip wiki!
 
 * [PKWARE APP NOTE](https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT)
 
-**OSX Prerequisites**
+**OSX Instructions**
+
+Prerequisite pkgconfig is required for cmake
 
 * `brew install pkgconfig`
+
+To build XCode projects
+
+* `cmake -G Xcode`
