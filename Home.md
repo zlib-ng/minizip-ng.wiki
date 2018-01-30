@@ -12,4 +12,4 @@ Welcome to the minizip wiki!
 
 **OSX Prerequisites**
 
-`brew install pkgconfig`
+* `brew install pkgconfig`
