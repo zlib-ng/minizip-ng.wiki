@@ -12,10 +12,6 @@ Welcome to the minizip wiki!
 
 **OSX Instructions**
 
-Prerequisite pkgconfig is required for cmake
-
-* `brew install pkgconfig`
-
 To create XCode projects
 
 * `cmake -G Xcode`
