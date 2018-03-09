@@ -18,6 +18,5 @@ To create XCode projects
 
 **Windows Zlib Installation**
 
-`cmake -DCMAKE_INSTALL_PREFIX="C:\Program Files (x86)\zlib" .`
-
-`cmake --build . --config Release --target INSTALL`
+* `cmake -DCMAKE_INSTALL_PREFIX="C:\Program Files (x86)\zlib" .`
+* `cmake --build . --config Release --target INSTALL`
