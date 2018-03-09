@@ -15,3 +15,8 @@ Welcome to the minizip wiki!
 To create XCode projects
 
 * `cmake -G Xcode`
+
+**Zlib Installation**
+
+`cmake -DCMAKE_INSTALL_PREFIX="C:\Program Files (x86)\zlib" .`
+`cmake --build . --config Release --target INSTALL`
