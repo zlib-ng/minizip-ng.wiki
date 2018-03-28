@@ -20,5 +20,8 @@ To create XCode projects
 
 * `cmake -DCMAKE_INSTALL_PREFIX="C:\Program Files (x86)\zlib" .`
 * `cmake --build . --config Release --target INSTALL`
+
+Or
+
 * `cmake -DZLIB_LIBRARY:FILEPATH="C:\Program Files (x86)\zlib\lib\zlibstaticd.lib" .`
 * `cmake -DZLIB_INCLUDE_DIR:PATH="C:\Program Files (x86)\zlib\include" .`
