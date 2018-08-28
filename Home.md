@@ -1,5 +1,3 @@
-Welcome to the minizip wiki!
-
 **OSX Instructions**
 
 To create XCode projects
