@@ -14,6 +14,32 @@ Or
 * `cmake -DZLIB_LIBRARY:FILEPATH="C:\Program Files (x86)\zlib\lib\zlibstaticd.lib" .`
 * `cmake -DZLIB_INCLUDE_DIR:PATH="C:\Program Files (x86)\zlib\include" .`
 
+#### Upgrading from 1.x
+
+If you are using CMAKE it will automatically include all the files and define all the #defines
+required based on your configuration and it will also build the project files necessary for your platform.
+
+However, for some projects it may be necessary to drop in the new files into an existing project. In that 
+instance, some #defines will have to be set as they have changed.
+
+|1.x|2.x|Description|
+|-|-|:-|
+||HAVE_ZLIB|Compile with ZLIB library. Older verisons of Minizip required ZLIB. It is now possible to alternatively compile only using liblzma library.|
+||HAVE_LZMA|Compile with LZMA support.|
+|HAVE_BZIP2|HAVE_BZIP2|Compile with BZIP2 library support.|
+|HAVE_APPLE_COMPRESSION||Not currently supported.|
+|HAVE_AES|HAVE_AES|Compile using AES encryption support.|
+||HAVE_PKCRYPT|Compile using PKWARE traditional encryption support. Previously this was automatically assumed.|
+|NOUNCRYPT|Nearest to MZ_ZIP_NO_ENCRYPTION|Previously turn off all decryption support.|
+|NOCRYPT|Nearest to MZ_ZIP_NO_ENCRYPTION|Previously turned off all encryption support.|
+||MZ_ZIP_NO_ENCRYPTION|Turns off all encryption/decryption support.|
+|NO_ADDFILEINEXISTINGZIP||Not currently supported.|
+|IOWIN32_USING_WINRT_API|MZ_WINRT_API|Enable WinRT API support in Win32 file I/O stream.|
+||MZ_ZIP_NO_COMPRESSION|Intended to reduce compilation size if not using zipping functionality.|
+||MZ_ZIP_NO_COMPRESSION|Intended to reduce compilation size if not using zipping functionality.|
+
+At a minimum HAVE_ZLIB and HAVE_PKCRYPT will be necessary to be defined for drop-in replacement. To determine which files to drop in, see the Contents section of the [README](https://github.com/nmoinvaz/minizip/blob/master/README.md).
+
 #### Memory Streaming
 
 To unzip from a zip file in memory pass the memory stream to the open function.
