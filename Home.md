@@ -2,7 +2,7 @@
 
 To create XCode projects
 
-* `cmake -G Xcode`
+* `cmake -G Xcode .`
 
 **Windows Zlib Installation**
 
