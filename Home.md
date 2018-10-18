@@ -1,10 +1,21 @@
-**OSX Instructions**
+### Table of Contents
 
-To create XCode projects
+* [XCode Instructions](#xcode)
+* [Zlib Instructions](#zlib)
+* [Limitations](#limitations)
+* [Upgrading from 1.x](#upgrading)
+* [Using Streams](#streams)
+* [Additional Code Examples](#examples)
+
+<a name="xcode"></a>
+### XCode Instructions
+
+To create an XCode project
 ```
 cmake -G Xcode .
 ```
-**Windows Zlib Installation**
+<a name="zlib"></a>
+### Zlib Installation (Windows)
 ```
 cmake -DCMAKE_INSTALL_PREFIX="C:\Program Files (x86)\zlib" .
 cmake --build . --config Release --target INSTALL
@@ -14,13 +25,14 @@ Or
 cmake -DZLIB_LIBRARY:FILEPATH="C:\Program Files (x86)\zlib\lib\zlibstaticd.lib" .
 cmake -DZLIB_INCLUDE_DIR:PATH="C:\Program Files (x86)\zlib\include" .
 ```
-#### Limitations
+<a name="limitations"></a>
+### Limitations
 
 + Archives are required to have a central directory.
 + Central directory header values should be correct and it is necessary for the compressed size to be accurate for WinZIP AES encryption.
 + Central directory is the only data stored on the last disk of a split-disk archive and doesn't follow disk size restrictions.
-
-#### Upgrading from 1.x
+<a name="upgrading"></a>
+### Upgrading from 1.x
 
 If you are using CMAKE it will automatically include all the files and define all the #defines
 required based on your configuration and it will also build the project files necessary for your platform.
@@ -46,7 +58,12 @@ instance, some #defines will have to be set as they have changed.
 
 At a minimum HAVE_ZLIB and HAVE_PKCRYPT will be necessary to be defined for drop-in replacement. To determine which files to drop in, see the Contents section of the [README](https://github.com/nmoinvaz/minizip/blob/master/README.md).
 
-#### Memory Streaming
+<a name="stream"></a>
+### Using Streams
+
+All input/output operations are done through the use of streams.
+
+#### Memory Stream
 
 To unzip from a zip file in memory pass the memory stream to the open function.
 ```
@@ -82,7 +99,7 @@ mz_stream_mem_delete(&mem_stream);
 
 For a complete example, see test_zip_mem() in [test.c](https://github.com/nmoinvaz/minizip/blob/master/test/test.c).
 
-#### Buffered Streaming
+#### Buffered Stream
 
 By default the library will read bytes typically one at a time. The buffered stream allows for buffered read and write operations to improve I/O performance.
 
@@ -119,8 +136,8 @@ mz_stream_open(split_stream, path..
 
 void *zip_handle = mz_zip_open(split_stream, MZ_OPEN_MODE_WRITE);
 ```
-
-**Additional Code Examples**
+<a name="examples"></a>
+#### Additional Code Examples
 
 Some of these may be out of date, but they can also be helpful.
 
