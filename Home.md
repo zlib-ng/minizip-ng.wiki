@@ -137,7 +137,7 @@ mz_stream_open(split_stream, path..
 void *zip_handle = mz_zip_open(split_stream, MZ_OPEN_MODE_WRITE);
 ```
 <a name="examples"></a>
-#### Additional Code Examples
+### Additional Code Examples
 
 Some of these may be out of date, but they can also be helpful.
 
