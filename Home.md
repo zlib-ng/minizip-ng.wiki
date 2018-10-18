@@ -1,7 +1,7 @@
 ### Table of Contents
 
 * [XCode Instructions](#xcode)
-* [Zlib Instructions](#zlib)
+* [Zlib Installation (Windows)](#zlib)
 * [Limitations](#limitations)
 * [Upgrading from 1.x](#upgrading)
 * [Using Streams](#streams)
