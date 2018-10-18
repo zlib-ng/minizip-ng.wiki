@@ -1,18 +1,24 @@
 **OSX Instructions**
 
 To create XCode projects
-
-* `cmake -G Xcode .`
-
+```
+cmake -G Xcode .
+```
 **Windows Zlib Installation**
-
-* `cmake -DCMAKE_INSTALL_PREFIX="C:\Program Files (x86)\zlib" .`
-* `cmake --build . --config Release --target INSTALL`
-
+```
+cmake -DCMAKE_INSTALL_PREFIX="C:\Program Files (x86)\zlib" .
+cmake --build . --config Release --target INSTALL
+```
 Or
+```
+cmake -DZLIB_LIBRARY:FILEPATH="C:\Program Files (x86)\zlib\lib\zlibstaticd.lib" .
+cmake -DZLIB_INCLUDE_DIR:PATH="C:\Program Files (x86)\zlib\include" .
+```
+#### Limitations
 
-* `cmake -DZLIB_LIBRARY:FILEPATH="C:\Program Files (x86)\zlib\lib\zlibstaticd.lib" .`
-* `cmake -DZLIB_INCLUDE_DIR:PATH="C:\Program Files (x86)\zlib\include" .`
++ Archives are required to have a central directory.
++ Central directory header values should be correct and it is necessary for the compressed size to be accurate for WinZIP AES encryption.
++ Central directory is the only data stored on the last disk of a split-disk archive and doesn't follow disk size restrictions.
 
 #### Upgrading from 1.x
 
