@@ -66,10 +66,18 @@ These are proposals for additional extrafields that are not in the ZIP specifica
 
 #### Hash (0x1a51)
 
-||Size||Type||Description||
-|2|uint16_t||Algorithm|
-|2|uint16_t||Digest size|
-|*|uint8_t*||Digest|
+|Size|Type|Description|
+|-|-|:-|
+|2|uint16_t|Algorithm|
+|2|uint16_t|Digest size|
+|*|uint8_t*|Digest|
+
+|Value|Description|
+|-|:-|
+|10|MD5|
+|20|SHA1|
+
+By default, the ZIP specification only includes a CRC hash of the uncompressed content. The hash extrafield allows additional hash digests of the uncompressed content to be stored with the central directory or local file headers. 
 
 <a name="stream"></a>
 ### Using Streams
