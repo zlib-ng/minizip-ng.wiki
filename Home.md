@@ -79,6 +79,14 @@ These are proposals for additional extrafields that are not in the ZIP specifica
 
 By default, the ZIP specification only includes a CRC hash of the uncompressed content. The hash extrafield allows additional hash digests of the uncompressed content to be stored with the central directory or local file headers. 
 
+#### Central Directory Info (0xcdcd)
+
+|Size|Type|Description|
+|-|-|:-|
+|8|uint64_t|Number of Entries|
+
+If the zip entry is the central directory for the archive, then this record contains information about the central directory.
+
 <a name="stream"></a>
 ### Using Streams
 
