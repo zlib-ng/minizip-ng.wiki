@@ -4,7 +4,7 @@
 * [Zlib Installation (Windows)](#zlib)
 * [Limitations](#limitations)
 * [Upgrading from 1.x](#upgrading)
-* [Extrafields](#extrafields)
+* [Extrafield Proposals](#extrafields)
 * [Using Streams](#streams)
 * [Additional Code Examples](#examples)
 
@@ -60,7 +60,7 @@ instance, some #defines will have to be set as they have changed.
 At a minimum HAVE_ZLIB and HAVE_PKCRYPT will be necessary to be defined for drop-in replacement. To determine which files to drop in, see the Contents section of the [README](https://github.com/nmoinvaz/minizip/blob/master/README.md).
 
 <a name="extrafields"></a>
-### Extrafields
+### Extrafield Proposals
 
 These are proposals for additional extrafields that are not in the ZIP specification.
 
