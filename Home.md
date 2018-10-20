@@ -85,7 +85,7 @@ By default, the ZIP specification only includes a CRC hash of the uncompressed c
 |-|-|:-|
 |8|uint64_t|Number of Entries|
 
-If the zip entry is the central directory for the archive, then this record contains information about the central directory.
+If the zip entry is the central directory for the archive, then this record contains information about that central directory.
 
 <a name="stream"></a>
 ### Using Streams
