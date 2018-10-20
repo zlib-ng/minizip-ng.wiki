@@ -4,6 +4,7 @@
 * [Zlib Installation (Windows)](#zlib)
 * [Limitations](#limitations)
 * [Upgrading from 1.x](#upgrading)
+* [Extrafields](#extrafields)
 * [Using Streams](#streams)
 * [Additional Code Examples](#examples)
 
@@ -57,6 +58,18 @@ instance, some #defines will have to be set as they have changed.
 ||MZ_ZIP_NO_COMPRESSION|Intended to reduce compilation size if not using zipping functionality.|
 
 At a minimum HAVE_ZLIB and HAVE_PKCRYPT will be necessary to be defined for drop-in replacement. To determine which files to drop in, see the Contents section of the [README](https://github.com/nmoinvaz/minizip/blob/master/README.md).
+
+<a name="extrafields"></a>
+### Extrafields
+
+These are proposals for additional extrafields that are not in the ZIP specification.
+
+#### Hash (0x1a51)
+
+||Size||Type||Description||
+|2|uint16_t||Algorithm|
+|2|uint16_t||Digest size|
+|*|uint8_t*||Digest|
 
 <a name="stream"></a>
 ### Using Streams
