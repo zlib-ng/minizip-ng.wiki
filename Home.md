@@ -76,6 +76,7 @@ These are proposals for additional extrafields that are not in the ZIP specifica
 |-|:-|
 |10|MD5|
 |20|SHA1|
+|23|SHA256|
 
 By default, the ZIP specification only includes a CRC hash of the uncompressed content. The hash extrafield allows additional hash digests of the uncompressed content to be stored with the central directory or local file headers. 
 
