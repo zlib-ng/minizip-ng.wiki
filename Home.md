@@ -29,7 +29,7 @@ cmake --build . --config Release --target INSTALL
 ```
 **Configure Existing Zlib Installation**
 
-To configure cmake with an existing zlib installation point cmake to your install directories:
+1. To configure cmake with an existing zlib installation point cmake to your install directories:
 
 ```
 cmake -DZLIB_LIBRARY:FILEPATH="C:\Program Files (x86)\zlib\lib\zlibstaticd.lib" .
