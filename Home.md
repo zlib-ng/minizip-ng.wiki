@@ -80,7 +80,7 @@ These are proposals for additional extrafields that are not in the ZIP specifica
 
 By default, the ZIP specification only includes a CRC hash of the uncompressed content. The hash extrafield allows additional hash digests of the uncompressed content to be stored with the central directory or local file headers. 
 
-#### Signing (0x10c5)
+#### CMS Signature (0x10c5)
 
 |Size|Type|Description|
 |-|-|:-|
