@@ -17,11 +17,20 @@ cmake -G Xcode .
 ```
 <a name="zlib"></a>
 ### Zlib Installation (Windows)
+
+**Compiling Zlib**
+
+1. Download the zlib source code
+2. To compile and install zlib to the Program Files directory with an Administrator command prompt:
+
 ```
 cmake -DCMAKE_INSTALL_PREFIX="C:\Program Files (x86)\zlib" .
 cmake --build . --config Release --target INSTALL
 ```
-Or
+**Configure Existing Zlib Installation**
+
+To configure cmake with an existing zlib installation point cmake to your install directories:
+
 ```
 cmake -DZLIB_LIBRARY:FILEPATH="C:\Program Files (x86)\zlib\lib\zlibstaticd.lib" .
 cmake -DZLIB_INCLUDE_DIR:PATH="C:\Program Files (x86)\zlib\include" .
