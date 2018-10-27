@@ -96,7 +96,7 @@ By default, the ZIP specification only includes a CRC hash of the uncompressed c
 |4|uint32_t|Length of signature|
 |*|uint8_t*|Variable length signature|
 
-Can be used to store a CMS signature.
+Stores a CMS signature whose message is a hash of the uncompressed content of the entry. During verification, the hash used for the message will always be the hash whose algorithm index is the highest. More secure hash algorithms should use higher algorithm index values.
 
 #### Central Directory (0xcdcd)
 
