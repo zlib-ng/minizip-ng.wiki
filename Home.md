@@ -94,8 +94,7 @@ By default, the ZIP specification only includes a CRC hash of the uncompressed c
 |Size|Type|Description|
 |-|-|:-|
 |4|uint32_t|Message type|
-|4|uint32_t|Length of signature|
-|*|uint8_t*|Variable length signature|
+|*|uint8_t*|Signature (variable length)|
 
 Stores a CMS signature. For our purposes, the message is a hash of the uncompressed content of the entry and the message type is the hash algorithm used to generate it.
 
