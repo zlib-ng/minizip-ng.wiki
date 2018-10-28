@@ -87,16 +87,15 @@ These are proposals for additional extrafields that are not in the ZIP specifica
 |20|SHA1|
 |23|SHA256|
 
-By default, the ZIP specification only includes a CRC hash of the uncompressed content. The Hash extrafield allows additional hash digests of the uncompressed content to be stored with the central directory or local file headers. 
+By default, the ZIP specification only includes a CRC hash of the uncompressed content. The Hash extrafield allows additional hash digests of the uncompressed content to be stored with the central directory or local file headers. If there are multiple Hash extrafields stored for an entry, they should be sorted in order of most secure to last secure. So that the first Hash extrafield that appears for the entry is always the one considered the most secure.
 
 #### CMS Signature (0x10c5)
 
 |Size|Type|Description|
 |-|-|:-|
-|4|uint32_t|Message type|
-|*|uint8_t*|Signature (variable length)|
+|*|uint8_t*|Variable-length signature|
 
-Stores a CMS signature. For our purposes, the message is a hash of the uncompressed content of the entry and the message type is the hash algorithm used to generate it.
+Stores a CMS signature whose message is a hash of the uncompressed content of the entry. The hash must correspond to the first Hash (0x1a51) extrafield stored in the entry's extrafield list.
 
 #### Central Directory (0xcdcd)
 
