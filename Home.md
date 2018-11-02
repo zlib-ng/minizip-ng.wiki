@@ -2,8 +2,9 @@
 
 * [XCode Instructions](#xcode)
 * [Zlib Configuration](#zlib)
-* [Limitations](#limitations)
+* [How to Create a Secure Zip](#securezip)
 * [Upgrading from 1.x](#upgrading)
+* [Limitations](#limitations)
 * [Extrafield Proposals](#extrafields)
 * [Using Streams](#streams)
 * [Additional Code Examples](#examples)
@@ -46,12 +47,16 @@ To configure cmake with an existing zlib installation point cmake to your instal
 cmake -DZLIB_LIBRARY:FILEPATH="C:\Program Files (x86)\zlib\lib\zlibstaticd.lib" .
 cmake -DZLIB_INCLUDE_DIR:PATH="C:\Program Files (x86)\zlib\include" .
 ```
-<a name="limitations"></a>
-### Limitations
 
-+ Archives are required to have a central directory.
-+ Central directory header values should be correct and it is necessary for the compressed size to be accurate for WinZIP AES encryption.
-+ Central directory is the only data stored on the last disk of a split-disk archive and doesn't follow disk size restrictions.
+<a name="securezip"></a>
+### How to Create a Secure Zip
+
+In order to create a secure zip file you must:
+
+* Use WinZIP AES encryption
+* Zip the central directory
+* Sign the zip file using a certificate
+
 <a name="upgrading"></a>
 ### Upgrading from 1.x
 
@@ -79,6 +84,12 @@ instance, some #defines will have to be set as they have changed.
 
 At a minimum HAVE_ZLIB and HAVE_PKCRYPT will be necessary to be defined for drop-in replacement. To determine which files to drop in, see the Contents section of the [README](https://github.com/nmoinvaz/minizip/blob/master/README.md).
 
+<a name="limitations"></a>
+### Limitations
+
++ Archives are required to have a central directory.
++ Central directory header values should be correct and it is necessary for the compressed size to be accurate for WinZIP AES encryption.
++ Central directory is the only data stored on the last disk of a split-disk archive and doesn't follow disk size restrictions.
 <a name="extrafields"></a>
 ### Extrafield Proposals
 
