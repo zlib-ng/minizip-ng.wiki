@@ -1,7 +1,7 @@
 ### Table of Contents
 
 * [XCode Instructions](#xcode)
-* [Zlib Installation (Windows)](#zlib)
+* [Zlib Configuration](#zlib)
 * [Limitations](#limitations)
 * [Upgrading from 1.x](#upgrading)
 * [Extrafield Proposals](#extrafields)
@@ -16,20 +16,31 @@ To create an XCode project
 cmake -G Xcode .
 ```
 <a name="zlib"></a>
-### Zlib Installation (Windows)
+### Zlib Configuration
 
-**Compiling Zlib**
+By default, if zlib is not found, it will be pulled as an external project and installed. 
 
-1. Download the zlib source code
-2. To compile and install zlib to the Program Files directory with an Administrator command prompt:
+* To specify your own zlib repository use `ZLIB_REPOSITORY` and/or `ZLIB_TAG`.
+* To specify your own zlib installation use `ZLIB_LIBRARY` and `ZLIB_INCLUDE_DIR`.
+
+**Compiling with Zlib-ng**
+
+To compile using zlib-ng use the following cmake args:
+
+```
+-DZLIB_REPOSITORY=https://github.com/Dead2/zlib-ng -DZLIB_TAG=develop
+```
+**Compiling and Installing Zlib (Windows)**
+
+To compile and install zlib to the Program Files directory with an Administrator command prompt:
 
 ```
 cmake -DCMAKE_INSTALL_PREFIX="C:\Program Files (x86)\zlib" .
 cmake --build . --config Release --target INSTALL
 ```
-**Configure Existing Zlib Installation**
+**Configure Existing Zlib Installation (Windows)**
 
-1. To configure cmake with an existing zlib installation point cmake to your install directories:
+To configure cmake with an existing zlib installation point cmake to your install directories:
 
 ```
 cmake -DZLIB_LIBRARY:FILEPATH="C:\Program Files (x86)\zlib\lib\zlibstaticd.lib" .
