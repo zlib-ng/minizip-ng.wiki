@@ -87,7 +87,7 @@ At a minimum HAVE_ZLIB and HAVE_PKCRYPT will be necessary to be defined for drop
 <a name="limitations"></a>
 ### Limitations
 
-+ Archives are required to have a central directory.
++ Archives are required to have a central directory unless recovery mode is enabled.
 + Central directory header values should be correct and it is necessary for the compressed size to be accurate for WinZIP AES encryption.
 + Central directory is the only data stored on the last disk of a split-disk archive and doesn't follow disk size restrictions.
 <a name="extrafields"></a>
