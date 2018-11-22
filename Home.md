@@ -71,8 +71,8 @@ instance, some #defines will have to be set as they have changed.
 ||HAVE_ZLIB|Compile with ZLIB library. Older verisons of Minizip required ZLIB. It is now possible to alternatively compile only using liblzma library.|
 ||HAVE_LZMA|Compile with LZMA support.|
 |HAVE_BZIP2|HAVE_BZIP2|Compile with BZIP2 library support.|
-|HAVE_APPLE_COMPRESSION||Not currently supported.|
-|HAVE_AES|HAVE_AES|Compile using AES encryption support.|
+|HAVE_APPLE_COMPRESSION|HAVE_LIBCOMP|Compile using Apple Compression library.|
+|HAVE_AES|HAVE_WZAES|Compile using AES encryption support.|
 ||HAVE_PKCRYPT|Compile using PKWARE traditional encryption support. Previously this was automatically assumed.|
 |NOUNCRYPT|Nearest to MZ_ZIP_NO_ENCRYPTION|Previously turn off all decryption support.|
 |NOCRYPT|Nearest to MZ_ZIP_NO_ENCRYPTION|Previously turned off all encryption support.|
