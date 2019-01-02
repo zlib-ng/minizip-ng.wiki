@@ -19,7 +19,7 @@ cmake -G Xcode .
 <a name="zlib"></a>
 ### Zlib Configuration
 
-By default, if zlib is not found, it will be pulled as an external project and installed. 
+By default, if zlib is not found, it will be pulled as an external project and installed. This requires [Git](https://git-scm.com/) to be installed and available to your command interpreter.
 
 * To specify your own zlib repository use `ZLIB_REPOSITORY` and/or `ZLIB_TAG`.
 * To specify your own zlib installation use `ZLIB_LIBRARY` and `ZLIB_INCLUDE_DIR`.
