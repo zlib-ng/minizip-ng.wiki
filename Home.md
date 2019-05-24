@@ -127,7 +127,7 @@ Stores a CMS signature whose message is a hash of the uncompressed content of th
 
 If the zip entry is the central directory for the archive, then this record contains information about that central directory.
 
-<a name="stream"></a>
+<a name="streams"></a>
 ### Using Streams
 
 All input/output operations are done through the use of streams.
