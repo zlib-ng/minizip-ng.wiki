@@ -1,6 +1,6 @@
 ### Table of Contents
 
-* [XCode Instructions](#xcode)
+* [Xcode Instructions](#xcode)
 * [Zlib Configuration](#zlib)
 * [How to Create a Secure Zip](#securezip)
 * [Upgrading from 1.x](#upgrading)
@@ -10,9 +10,9 @@
 * [Additional Code Examples](#examples)
 
 <a name="xcode"></a>
-### XCode Instructions
+### Xcode Instructions
 
-To create an XCode project
+To create an Xcode project
 ```
 cmake -G Xcode .
 ```
