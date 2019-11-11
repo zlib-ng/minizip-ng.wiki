@@ -5,6 +5,7 @@
 * [How to Create a Secure Zip](#securezip)
 * [Upgrading from 1.x](#upgrading)
 * [Limitations](#limitations)
+* [Third-Party Limitations](#thirdpartylimitations)
 * [Extrafield Proposals](#extrafields)
 * [Using Streams](#streams)
 * [Additional Code Examples](#examples)
@@ -90,6 +91,13 @@ At a minimum HAVE_ZLIB and HAVE_PKCRYPT will be necessary to be defined for drop
 + Archives are required to have a central directory unless recovery mode is enabled.
 + Central directory header values should be correct and it is necessary for the compressed size to be accurate for encryption.
 + Central directory is the only data stored on the last disk of a split-disk archive and doesn't follow disk size restrictions.
+
+<a name="thirdpartylimitations"></a>
+### Third-Party Limitations
+
+* Windows Explorer zip extraction utility does not support disk splitting. [1](https://stackoverflow.com/questions/31286707/the-same-volume-can-not-be-used-as-both-the-source-and-destination)
+* macOS archive utility does not properly support ZIP files over 4GB. [1](http://web.archive.org/web/20140331005235/http://www.springyarchiver.com/blog/topic/topic/203) [2](https://bitinn.net/10716/)
+
 <a name="extrafields"></a>
 ### Extrafield Proposals
 
