@@ -85,6 +85,8 @@ instance, some #defines will have to be set as they have changed.
 
 At a minimum HAVE_ZLIB and HAVE_PKCRYPT will be necessary to be defined for drop-in replacement. To determine which files to drop in, see the Contents section of the [README](https://github.com/nmoinvaz/minizip/blob/master/README.md).
 
+The compatibility layer for 1.x does not currently provide support for the `ioapi` interface; it has been replaced with a new streaming interface. It is possible to create your a stream interface in a similar way that you would have created an  ioapi interface.
+
 <a name="limitations"></a>
 ### Limitations
 
