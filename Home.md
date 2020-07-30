@@ -149,14 +149,20 @@ To unzip from a zip file in memory pass the memory stream to the open function.
 uint8_t *zip_buffer = NULL;
 int32_t zip_buffer_size = 0;
 void *mem_stream = NULL;
+void *zip_handle = NULL;
 
-// fill zip_buffer with zip contents
+/* fill zip_buffer with zip contents */
+
 mz_stream_mem_create(&mem_stream);
 mz_stream_mem_set_buffer(mem_stream, zip_buffer, zip_buffer_size);
 mz_stream_open(mem_stream, NULL, MZ_OPEN_MODE_READ);
 
-void *zip_handle = mz_zip_open(mem_stream, MZ_OPEN_MODE_READ);
-// do unzip operations
+mz_zip_create(&zip_handle);
+err = mz_zip_open(zip_handle, mem_stream, MZ_OPEN_MODE_READ);
+
+/* do unzip operations */
+
+mz_zip_delete(&zip_handle);
 
 mz_stream_mem_delete(&mem_stream);
 ```
