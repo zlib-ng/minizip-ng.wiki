@@ -1,16 +1,8 @@
 ### Table of Contents
 
-* [Xcode Instructions](#xcode)
 * [Using Streams](#streams)
 * [Additional Code Examples](#examples)
 
-<a name="xcode"></a>
-### Xcode Instructions
-
-To create an Xcode project
-```
-cmake -G Xcode .
-```
 <a name="streams"></a>
 ### Using Streams
 
