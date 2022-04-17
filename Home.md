@@ -11,7 +11,7 @@ All input/output operations are done through the use of streams.
 #### Memory Stream
 
 To unzip from a zip file in memory pass the memory stream to the open function.
-```
+```c
 uint8_t *zip_buffer = NULL;
 int32_t zip_buffer_size = 0;
 void *mem_stream = NULL;
@@ -35,7 +35,7 @@ mz_stream_mem_delete(&mem_stream);
 
 To create a zip file in memory first create a growable memory stream and pass it to the open function.
 
-```
+```c
 void *mem_stream = NULL;
 void *zip_handle = NULL;
 
@@ -59,7 +59,7 @@ For a complete example, see test_stream_mem() in [test.c](https://github.com/nmo
 
 By default the library will read bytes typically one at a time. The buffered stream allows for buffered read and write operations to improve I/O performance.
 
-```
+```c
 void *stream = NULL;
 void *buf_stream = NULL;
 void *zip_handle = NULL;
@@ -85,7 +85,7 @@ mz_stream_buffered_delete(&buf_stream);
 
 To create an archive with multiple disks use the disk splitting stream and supply a disk size value in bytes.
 
-```
+```c
 void *stream = NULL;
 void *split_stream = NULL;
 void *zip_handle = NULL;
